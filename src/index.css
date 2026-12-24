@@ -1,0 +1,108 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --background: 228 12% 4%;
+        --foreground: 220 20% 96%;
+        --card: 225 12% 11%;
+        --card-foreground: 220 20% 96%;
+        --popover: 225 12% 11%;
+        --popover-foreground: 220 20% 96%;
+        --primary: 187 100% 50%;
+        --primary-foreground: 228 12% 6%;
+        --secondary: 225 8% 14%;
+        --secondary-foreground: 220 20% 96%;
+        --muted: 225 8% 14%;
+        --muted-foreground: 220 12% 65%;
+        --accent: 225 8% 14%;
+        --accent-foreground: 220 20% 96%;
+        --destructive: 12 95% 45%;
+        --destructive-foreground: 220 20% 96%;
+        --border: 225 12% 17%;
+        --input: 225 12% 17%;
+        --ring: 187 100% 50%;
+        --radius: 0.75rem;
+    }
+}
+
+@layer base {
+    * {
+        @apply border-border;
+    }
+    html {
+        scroll-behavior: smooth;
+    }
+    body {
+        @apply bg-background text-foreground;
+        font-family: "Plus Jakarta Sans", sans-serif;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+    ::selection {
+        background: #00f0ff;
+        color: #08090b;
+    }
+    :focus-visible {
+        outline: 2px solid #00f0ff;
+        outline-offset: 2px;
+    }
+}
+
+html.lenis,
+html.lenis body {
+    height: auto;
+}
+html,
+body {
+    overflow-x: clip;
+}
+.lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+::-webkit-scrollbar-track {
+    background: #08090b;
+}
+::-webkit-scrollbar-thumb {
+    background: #242933;
+    border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(0, 240, 255, 0.35);
+}
+
+.grain {
+    position: fixed;
+    inset: 0;
+    z-index: 70;
+    pointer-events: none;
+    opacity: 0.05;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.6'/%3E%3C/svg%3E");
+}
+
+.glass {
+    background: rgba(24, 27, 34, 0.55);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+}
+
+.text-stroke {
+    -webkit-text-stroke: 1.5px rgba(242, 244, 248, 0.9);
+    color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
