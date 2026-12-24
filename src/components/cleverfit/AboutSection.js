@@ -47,7 +47,7 @@ export const AboutSection = () => (
                                 20 × 7 m
                             </p>
                             <p className="mt-1 text-sm text-mist">
-                                Pileta semiolímpica
+                                Pileta climatizada
                             </p>
                         </div>
                         <div className="rounded-2xl border border-stroke bg-graphite p-6">

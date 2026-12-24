@@ -2,29 +2,29 @@ import { Reveal } from "./Reveal";
 
 const CARDS = [
     {
-        img: "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1200&q=80",
-        alt: "Atleta preparando una barra olímpica en la sala de fuerza",
+        img: "/img/mancuernas.jpg",
+        alt: "Mancuernas en la sala de fuerza de Cleverfit",
         badge: "Fuerza Pura",
         title: "Levantamiento olímpico",
         desc: "Espacio de sobrecarga con estructura de racks, barras y discos olímpicos para sentadilla, peso muerto y empujes.",
     },
     {
-        img: "https://images.pexels.com/photos/6389500/pexels-photo-6389500.jpeg?auto=compress&cs=tinysrgb&w=1200",
-        alt: "Medicine balls en la zona de entrenamiento funcional",
+        img: "/img/gym-1.jpg",
+        alt: "Clase en el gimnasio de Cleverfit",
         badge: "Movimiento Natural",
         title: "Entrenamiento funcional",
         desc: "Pesas rusas, medicine balls, mancuernas y bandas elásticas para trabajar el cuerpo en todos sus ejes y rangos naturales.",
     },
     {
-        img: "https://images.unsplash.com/photo-1637430308606-86576d8fef3c?auto=format&fit=crop&w=1200&q=80",
-        alt: "Filas de máquinas de cardio en el gimnasio",
+        img: "/img/gym-2.jpg",
+        alt: "Alumnos entrenando en Cleverfit",
         badge: "Resistencia",
         title: "Cardio & rendimiento",
         desc: "Cintas, bicicletas, elípticos y remos inerciales para gimnasia cardiovascular de bajo impacto articular.",
     },
     {
-        img: "https://images.pexels.com/photos/9958668/pexels-photo-9958668.jpeg?auto=compress&cs=tinysrgb&w=1200",
-        alt: "Sala de entrenamiento con barras y cuerdas",
+        img: "/img/logo-pared.jpg",
+        alt: "Logo de Cleverfit en la pared del centro",
         badge: "Profe en Sala",
         title: "Planificación personalizada",
         desc: "Profesionales de educación física con experiencia en entrenamiento y rehabilitación adaptan todo a tu objetivo.",

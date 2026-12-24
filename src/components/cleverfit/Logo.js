@@ -1,53 +1,11 @@
-export const LogoMark = ({ className = "h-9 w-9" }) => (
-    <svg
-        viewBox="0 0 64 64"
-        fill="none"
-        className={className}
-        aria-hidden="true"
-    >
-        <rect
-            x="2"
-            y="2"
-            width="60"
-            height="60"
-            rx="14"
-            fill="#08090B"
-            stroke="#242933"
-            strokeWidth="3"
-        />
-        <path
-            d="M12 39c6-9 10-9 16 0s10 9 16 0"
-            stroke="#00F0FF"
-            strokeWidth="4"
-            strokeLinecap="round"
-        />
-        <path
-            d="M12 27c6-9 10-9 16 0s10 9 16 0"
-            stroke="#F2F4F8"
-            strokeWidth="4"
-            strokeLinecap="round"
-        />
-        <path
-            d="M47 12v26"
-            stroke="#FF4422"
-            strokeWidth="4"
-            strokeLinecap="round"
-        />
-    </svg>
-);
-
 export const LogoLockup = () => (
-    <span className="flex items-center gap-3">
-        <LogoMark className="h-9 w-9" />
-        <span className="leading-none">
-            <span className="block font-display text-lg font-extrabold tracking-tight text-chalk">
-                CLEVER<span className="text-ion">FIT</span>
-            </span>
-            <span className="mt-1 hidden font-mono text-[9px] uppercase tracking-[0.28em] text-mist sm:block">
-                Pileta & Centro de Entrenamiento
-            </span>
-        </span>
-    </span>
+    <img
+        src={`${process.env.PUBLIC_URL}/img/logo.png`}
+        alt="Cleverfit"
+        width="250"
+        height="96"
+        className="h-11 w-auto"
+    />
 );
 
 export const WhatsAppGlyph = ({ className = "h-6 w-6" }) => (

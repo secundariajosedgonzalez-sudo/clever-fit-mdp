@@ -68,6 +68,9 @@ function App() {
                 </main>
                 <Footer />
                 <FloatingWhatsApp />
+                <p className="fixed bottom-4 left-4 z-40 rounded-full border border-ion/60 bg-void/90 px-4 py-2 text-xs font-semibold text-chalk">
+                    Propuesta de diseño no oficial
+                </p>
                 <div className="grain" aria-hidden="true" />
             </div>
         </ErrorBoundary>

@@ -13,7 +13,7 @@ module.exports = {
                 machined: "#111317",
                 graphite: "#181B22",
                 stroke: "#242933",
-                ion: "#00F0FF",
+                ion: "#F5B400",
                 flame: "#FF4422",
                 chalk: "#F2F4F8",
                 mist: "#8A93A4",

@@ -11,7 +11,7 @@ export const FloatingWhatsApp = () => (
         className="group fixed bottom-5 right-5 z-40"
     >
         <span className="absolute inset-0 animate-pulse-ring rounded-full bg-ion" />
-        <span className="relative flex h-14 w-14 items-center justify-center rounded-full bg-ion text-void shadow-[0_0_30px_rgba(0,240,255,0.35)] transition-transform group-hover:scale-105">
+        <span className="relative flex h-14 w-14 items-center justify-center rounded-full bg-ion text-void shadow-[0_0_30px_rgba(245,180,0,0.35)] transition-transform group-hover:scale-105">
             <WhatsAppGlyph className="h-7 w-7" />
         </span>
     </a>

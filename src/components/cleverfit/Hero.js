@@ -3,8 +3,7 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import { ArrowUpRight, Droplets, MapPin, ShieldCheck, Waves } from "lucide-react";
 import { scrollToId, WHATSAPP_URL } from "../../lib/scroll";
 
-const HERO_IMG =
-    "https://images.unsplash.com/photo-1530549387789-4c1017266635?auto=format&fit=crop&w=1920&q=80";
+const HERO_IMG = "/img/fachada.jpg";
 
 const PILLS = [
     { icon: Droplets, label: "Agua Climatizada", value: "32°C constantes" },
@@ -41,7 +40,7 @@ export const Hero = () => {
             <motion.div style={{ y: bgY }} className="absolute inset-0">
                 <img
                     src={HERO_IMG}
-                    alt="Nadador entrenando en la pileta climatizada de Cleverfit"
+                    alt="Frente de Cleverfit en Av. Libertad 3660"
                     className="h-full w-full scale-110 object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-void via-void/70 to-void/40" />
@@ -68,22 +67,12 @@ export const Hero = () => {
                 <h1 className="font-display text-[clamp(1.85rem,6vw,5rem)] font-extrabold uppercase leading-[0.98] tracking-tight text-chalk">
                     <span className="block overflow-hidden pb-1">
                         <motion.span className="block" {...lineAnim(0)}>
-                            El agua a <span className="text-ion">32°C</span>.
-                        </motion.span>
-                    </span>
-                    <span className="block overflow-hidden pb-1">
-                        <motion.span className="block" {...lineAnim(1)}>
-                            El hierro
-                        </motion.span>
-                    </span>
-                    <span className="block overflow-hidden pb-1">
-                        <motion.span className="block" {...lineAnim(2)}>
-                            olímpico.
+                            Pileta a <span className="text-ion">32°C</span> y gimnasio.
                         </motion.span>
                     </span>
                     <span className="block overflow-hidden pb-2">
-                        <motion.span className="text-stroke block" {...lineAnim(3)}>
-                            Tu mejor versión.
+                        <motion.span className="text-stroke block" {...lineAnim(1)}>
+                            Para todas las edades.
                         </motion.span>
                     </span>
                 </h1>

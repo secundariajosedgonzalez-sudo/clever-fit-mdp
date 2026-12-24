@@ -82,8 +82,7 @@ export const ScheduleSection = () => {
                         </h2>
                         <p className="mt-8 max-w-md text-base leading-relaxed text-mist sm:text-lg">
                             Los cupos y las actividades se coordinan de forma
-                            presencial o por WhatsApp. Recomendá confirmar tu turno
-                            antes de venir: la demanda es alta.
+                            presencial o por WhatsApp.
                         </p>
                     </Reveal>
 

@@ -9,8 +9,7 @@ import {
 } from "lucide-react";
 import { Reveal } from "./Reveal";
 
-const POOL_IMG =
-    "https://images.pexels.com/photos/9030298/pexels-photo-9030298.jpeg?auto=compress&cs=tinysrgb&w=1200";
+const POOL_IMG = "/img/pileta.jpg";
 
 const SPECS = [
     {
@@ -52,10 +51,12 @@ const SPECS = [
 ];
 
 const ACTIVITIES = [
-    "Natación para adultos",
-    "Escuela de natación infantil",
-    "Aquagym y gimnasia acuática",
-    "Nado libre y recuperación",
+    "Pileta escuela para niños y adultos",
+    "Gimnasia acuática",
+    "Gimnasia terapéutica",
+    "Matronatación",
+    "Rehabilitación",
+    "Fobia al agua",
 ];
 
 const zoneFor = (d) => {
@@ -97,7 +98,7 @@ export const PoolSection = () => {
                         <div className="relative overflow-hidden rounded-2xl border border-stroke">
                             <img
                                 src={POOL_IMG}
-                                alt="Nadador bajo el agua en la pileta climatizada de Cleverfit"
+                                alt="Pileta climatizada de Cleverfit"
                                 loading="lazy"
                                 className="h-72 w-full object-cover transition-transform duration-700 hover:scale-105 sm:h-96"
                             />

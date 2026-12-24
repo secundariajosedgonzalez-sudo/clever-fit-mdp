@@ -10,7 +10,7 @@
         --card-foreground: 220 20% 96%;
         --popover: 225 12% 11%;
         --popover-foreground: 220 20% 96%;
-        --primary: 187 100% 50%;
+        --primary: 44 100% 48%;
         --primary-foreground: 228 12% 6%;
         --secondary: 225 8% 14%;
         --secondary-foreground: 220 20% 96%;
@@ -22,7 +22,7 @@
         --destructive-foreground: 220 20% 96%;
         --border: 225 12% 17%;
         --input: 225 12% 17%;
-        --ring: 187 100% 50%;
+        --ring: 44 100% 48%;
         --radius: 0.75rem;
     }
 }
@@ -41,11 +41,11 @@
         -moz-osx-font-smoothing: grayscale;
     }
     ::selection {
-        background: #00f0ff;
+        background: #f5b400;
         color: #08090b;
     }
     :focus-visible {
-        outline: 2px solid #00f0ff;
+        outline: 2px solid #f5b400;
         outline-offset: 2px;
     }
 }
@@ -73,7 +73,7 @@ body {
     border-radius: 8px;
 }
 ::-webkit-scrollbar-thumb:hover {
-    background: rgba(0, 240, 255, 0.35);
+    background: rgba(245, 180, 0, 0.35);
 }
 
 .grain {

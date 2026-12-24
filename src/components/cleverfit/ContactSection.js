@@ -48,7 +48,7 @@ export const ContactSection = () => (
                                 </p>
                                 <p className="mt-3 max-w-sm text-sm font-medium">
                                     Consultá planes, aranceles y cupos de pileta y
-                                    gimnasio. Respondemos en el día.
+                                    gimnasio.
                                 </p>
                             </div>
                             <div className="mt-8 flex flex-wrap items-center gap-3">

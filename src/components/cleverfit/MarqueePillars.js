@@ -1,7 +1,7 @@
 import Marquee from "react-fast-marquee";
 
 const ITEMS = [
-    "20m Natatorio Profesional",
+    "Pileta de 20 m",
     "32°C Temperatura Terapéutica",
     "Tratamiento por Ionización",
     "Guardavidas Permanentes",
