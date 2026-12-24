@@ -92,8 +92,8 @@ body {
 }
 
 .text-stroke {
-    -webkit-text-stroke: 1.5px rgba(242, 244, 248, 0.9);
-    color: transparent;
+    color: #f2f4f8;
+    filter: url(#outline);
 }
 
 @media (prefers-reduced-motion: reduce) {

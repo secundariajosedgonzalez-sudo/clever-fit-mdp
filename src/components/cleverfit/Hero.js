@@ -64,10 +64,20 @@ export const Hero = () => {
                     Pileta & Centro de Entrenamiento — Mar del Plata
                 </motion.p>
 
-                <h1 className="font-display text-[clamp(1.85rem,6vw,5rem)] font-extrabold uppercase leading-[0.98] tracking-tight text-chalk">
+                {/* Dibuja solo el contorno exterior de las letras huecas */}
+                <svg aria-hidden="true" className="absolute h-0 w-0">
+                    <filter id="outline">
+                        <feMorphology in="SourceAlpha" operator="dilate" radius="1.5" result="grown" />
+                        <feComposite in="grown" in2="SourceAlpha" operator="out" result="ring" />
+                        <feFlood floodColor="#F2F4F8" floodOpacity="0.9" />
+                        <feComposite in2="ring" operator="in" />
+                    </filter>
+                </svg>
+
+                <h1 className="font-display text-[clamp(1.85rem,5vw,4.25rem)] font-extrabold uppercase leading-[0.98] tracking-tight text-chalk">
                     <span className="block overflow-hidden pb-1">
                         <motion.span className="block" {...lineAnim(0)}>
-                            Pileta a <span className="text-ion">32°C</span> y gimnasio.
+                            Pileta a <span className="text-ion lining-nums">32°C</span> y gimnasio.
                         </motion.span>
                     </span>
                     <span className="block overflow-hidden pb-2">
